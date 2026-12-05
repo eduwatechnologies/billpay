@@ -1,6 +1,6 @@
 {
   "expo": {
-    "name": "billpay",
+    "name": "BillPay",
     "slug": "billpay",
     "version": "1.0.0",
     "orientation": "portrait",
@@ -10,7 +10,7 @@
     "splash": {
       "image": "./assets/splash-icon.png",
       "resizeMode": "contain",
-      "backgroundColor": "#ffffff"
+      "backgroundColor": "#1F4FD8"
     },
     "ios": {
       "supportsTablet": true
@@ -25,6 +25,18 @@
     },
     "web": {
       "favicon": "./assets/favicon.png"
-    }
+    },
+    "plugins": [
+      "expo-router",
+      "expo-font",
+      "expo-secure-store",
+      [
+        "expo-local-authentication",
+        {
+          "faceIDPermission": "Allow BillPay to use Face ID to confirm payments."
+        }
+      ]
+    ],
+    "scheme": "billpay"
   }
 }
