@@ -53,7 +53,7 @@ export default function Cable() {
             {BOUQUETS.map((b) => {
               const on = b.id === bouquetId;
               return (
-                <PressableScale key={b.id} onPress={() => setBouquetId(b.id)} accessibilityRole="button" accessibilityLabel={b.name} className={`flex-row items-center gap-3 rounded-2xl border-[1.5px] p-3.5 ${on ? 'border-brand bg-brand-soft' : 'border-[#D3DAEA] bg-white'}`}>
+                <PressableScale key={b.id} onPress={() => setBouquetId(b.id)} accessibilityRole="button" accessibilityLabel={b.name} className={`flex-row items-center gap-3 rounded-2xl border-[1.5px] p-3.5 ${on ? 'border-brand bg-brand-soft' : 'border-line bg-white'}`}>
                   <View className="flex-1">
                     <Text className="text-[15px] font-bold text-ink">{b.name}</Text>
                     <Text className="mt-0.5 text-xs text-muted">{b.validity}</Text>
@@ -65,7 +65,7 @@ export default function Cable() {
           </View>
         </Reveal>
         <Reveal index={3} style={{ marginTop: 24 }}>
-          <View className="gap-2.5 rounded-2xl bg-white p-4">
+          <View className="gap-2.5 rounded-3xl bg-white p-4">
             <View className="flex-row justify-between"><Text className="text-sm text-ink">Bouquet</Text><Text className="text-sm text-ink">{bouquet.name}</Text></View>
             <View className="flex-row justify-between border-t border-line pt-2.5"><Text className="text-sm font-bold text-ink">Total</Text><Text className="text-sm font-bold text-ink">{naira(bouquet.price)}</Text></View>
           </View>

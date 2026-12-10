@@ -48,7 +48,7 @@ export default function Education() {
           <Field label="Quantity" value={qty} onChangeText={(t) => setQty(t.replace(/\D/g, '').slice(0, 2))} keyboardType="number-pad" placeholder="1" />
         </Reveal>
         <Reveal index={2} style={{ marginTop: 24 }}>
-          <View className="gap-2.5 rounded-2xl bg-white p-4">
+          <View className="gap-2.5 rounded-3xl bg-white p-4">
             <View className="flex-row justify-between"><Text className="text-sm text-muted">Unit price</Text><Text className="text-sm text-muted">{naira(exam.price)}</Text></View>
             <View className="flex-row justify-between"><Text className="text-sm text-ink">Quantity</Text><Text className="text-sm text-ink">{quantity}</Text></View>
             <View className="flex-row justify-between border-t border-line pt-2.5"><Text className="text-sm font-bold text-ink">Total</Text><Text className="text-sm font-bold text-ink">{naira(total)}</Text></View>

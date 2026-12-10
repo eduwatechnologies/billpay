@@ -33,7 +33,7 @@ export default function Review() {
           <View className="items-center py-5">
             <Reveal from="scale">
               <View className="h-16 w-16 items-center justify-center rounded-full bg-brand-soft">
-                <Icon name="shield" size={30} />
+                <Icon name="shield" size={30} color="#8EAF00" />
               </View>
             </Reveal>
             <Reveal index={1}>
@@ -42,7 +42,7 @@ export default function Review() {
             </Reveal>
           </View>
           <Reveal index={2}>
-            <View className="gap-3.5 rounded-2xl bg-white p-4">
+            <View className="gap-3.5 rounded-3xl bg-white p-4">
               <Line label="Service" value={p.service ?? 'MTN airtime'} />
               <Line label="Details" value={p.phone ?? '08012345678'} />
               <Line label="Amount" value={naira(amount)} />
@@ -53,7 +53,7 @@ export default function Review() {
           </Reveal>
           <Reveal index={3}>
             <View className="mt-4 flex-row items-center justify-center gap-2">
-              <Icon name="lock" size={14} color="#4A5468" />
+              <Icon name="lock" size={14} color="#777777" />
               <Text className="text-[13px] text-muted">You will be asked for your transaction PIN.</Text>
             </View>
           </Reveal>

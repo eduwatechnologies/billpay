@@ -11,7 +11,7 @@ export default function RootLayout() {
         screenOptions={{
           headerShown: false,
           animation: 'slide_from_right',
-          contentStyle: { backgroundColor: '#F4F6FB' },
+          contentStyle: { backgroundColor: '#EBEBEB' },
         }}
       >
         <Stack.Screen name="(auth)" options={{ animation: 'fade' }} />

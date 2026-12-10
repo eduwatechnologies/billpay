@@ -47,9 +47,9 @@ export const DATA_PLANS = [
 ];
 
 export const ADS = [
-  { id: '1', title: '[AD HEADLINE 1]', body: '[One line about the offer]', bg: '#E6ECFD' },
-  { id: '2', title: '[AD HEADLINE 2]', body: '[One line about the offer]', bg: '#FFF1D6' },
-  { id: '3', title: '[AD HEADLINE 3]', body: '[One line about the offer]', bg: '#E3F5EA' },
+  { id: '1', title: '[AD HEADLINE 1]', body: '[One line about the offer]', bg: '#111111' },
+  { id: '2', title: '[AD HEADLINE 2]', body: '[One line about the offer]', bg: '#111111' },
+  { id: '3', title: '[AD HEADLINE 3]', body: '[One line about the offer]', bg: '#111111' },
 ];
 
 /**

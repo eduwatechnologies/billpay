@@ -1,18 +1,28 @@
 /** @type {import('tailwindcss').Config} */
+
+// Design tokens for the lime + black fintech identity.
+// Semantic names (brand/ink/muted/...) are kept so existing screens inherit the
+// new palette automatically; raw tokens (lime/black/card) are available too.
 module.exports = {
   content: ['./app/**/*.{ts,tsx}', './components/**/*.{ts,tsx}'],
   presets: [require('nativewind/preset')],
   theme: {
     extend: {
       colors: {
-        brand: { DEFAULT: '#1F4FD8', soft: '#E6ECFD' },
-        ink: '#0F1B3D',
-        muted: '#4A5468',
-        surface: '#F4F6FB',
-        line: '#E2E7F3',
-        success: { DEFAULT: '#0B7A43', soft: '#E3F5EA' },
+        // Primary — electric lime
+        brand: { DEFAULT: '#B6E000', dark: '#8EAF00', soft: '#F1F7D2' },
+        lime: { DEFAULT: '#B6E000', dark: '#8EAF00', soft: '#F1F7D2' },
+        // Neutrals
+        ink: '#111111',
+        black: '#111111',
+        muted: '#777777',
+        surface: '#EBEBEB',
+        card: '#FFFFFF',
+        line: '#E0E0E0',
+        // Status
+        success: { DEFAULT: '#84A900', soft: '#EDF4D3' },
         warn: { DEFAULT: '#8A5A00', soft: '#FFF1D6' },
-        danger: { DEFAULT: '#B42318', soft: '#FDE7E5' },
+        danger: { DEFAULT: '#DC4545', soft: '#FCE9E9' },
       },
     },
   },

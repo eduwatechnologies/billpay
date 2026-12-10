@@ -13,7 +13,7 @@ export function OtpInput({ value, onChange, length = 6 }: Props) {
         const char = value[i] ?? '';
         const active = i === value.length;
         return (
-          <View key={i} className={`h-[58px] flex-1 items-center justify-center rounded-xl border-[1.5px] bg-white ${char || active ? 'border-brand' : 'border-[#D3DAEA]'}`}>
+          <View key={i} className={`h-[58px] flex-1 items-center justify-center rounded-[14px] border-[1.5px] bg-white ${char || active ? 'border-brand' : 'border-line'}`}>
             <Text className="text-xl font-bold text-ink">{char}</Text>
           </View>
         );

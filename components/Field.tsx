@@ -12,14 +12,14 @@ export function Field({ label, prefix, reveal, secureTextEntry, style, ...rest }
   return (
     <View className="mt-4">
       <Text className="mb-2 text-[13px] font-semibold text-muted">{label}</Text>
-      <View className={`h-[52px] flex-row items-center gap-2 rounded-xl border-[1.5px] bg-white px-4 ${focused ? 'border-brand' : 'border-[#D3DAEA]'}`}>
+      <View className={`h-[54px] flex-row items-center gap-2 rounded-[14px] border-[1.5px] bg-white px-4 ${focused ? 'border-brand' : 'border-line'}`}>
         {prefix ? <Text className="text-base font-semibold text-muted">{prefix}</Text> : null}
         <TextInput
           {...rest}
           style={[{ paddingVertical: 0, textAlignVertical: 'center' }, style]}
           secureTextEntry={hidden}
           accessibilityLabel={label}
-          placeholderTextColor="#8A93A6"
+          placeholderTextColor="#9A9A9A"
           onFocus={(e) => {
             setFocused(true);
             rest.onFocus?.(e);
@@ -32,7 +32,7 @@ export function Field({ label, prefix, reveal, secureTextEntry, style, ...rest }
         />
         {reveal ? (
           <PressableScale onPress={() => setHidden((h) => !h)} accessibilityRole="button" accessibilityLabel={hidden ? 'Show password' : 'Hide password'} className="h-10 w-10 items-center justify-center">
-            <Icon name={hidden ? 'eye' : 'eye-off'} size={20} color="#4A5468" />
+            <Icon name={hidden ? 'eye' : 'eye-off'} size={20} color="#777777" />
           </PressableScale>
         ) : null}
       </View>

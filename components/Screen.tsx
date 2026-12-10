@@ -23,10 +23,10 @@ export function Screen({ title, back, tabs, footer, action, children }: Props) {
   return (
     <View className="flex-1 bg-surface">
       {title ? (
-        <View className="flex-row items-center gap-2 bg-white px-3 pb-3" style={{ paddingTop: insets.top + 8 }}>
+        <View className="flex-row items-center gap-2 border-b border-line bg-white px-3 pb-3" style={{ paddingTop: insets.top + 8 }}>
           {back ? (
             <PressableScale onPress={() => router.back()} className="h-11 w-11 items-center justify-center" accessibilityLabel="Back">
-              <Icon name="chevron-left" size={26} color="#0F1B3D" />
+              <Icon name="chevron-left" size={26} color="#111111" />
             </PressableScale>
           ) : (
             <View className="w-2" />
@@ -38,12 +38,12 @@ export function Screen({ title, back, tabs, footer, action, children }: Props) {
       <ScrollView
         className="flex-1"
         keyboardShouldPersistTaps="handled"
-        contentContainerStyle={{ paddingBottom: tabs ? 24 : 16 }}
+        contentContainerStyle={{ paddingBottom: tabs ? 108 : 16 }}
         showsVerticalScrollIndicator={false}
       >
         {children}
       </ScrollView>
-      {footer ? <View className="px-5" style={{ paddingBottom: insets.bottom + 16, paddingTop: 12 }}>{footer}</View> : null}
+      {footer ? <View className="border-t border-line bg-white px-5" style={{ paddingBottom: insets.bottom + 16, paddingTop: 12 }}>{footer}</View> : null}
     </View>
   );
 }

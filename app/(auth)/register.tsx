@@ -65,11 +65,11 @@ export default function Register() {
                 accessibilityState={{ checked: agree }}
                 accessibilityLabel="Agree to Terms of Service and Privacy Policy"
               >
-                <View className={`mt-0.5 h-6 w-6 items-center justify-center rounded-md border-[1.5px] ${agree ? 'border-brand bg-brand' : 'border-[#D3DAEA] bg-white'}`}>
-                  {agree ? <Icon name="check" size={15} color="#FFFFFF" /> : null}
+                <View className={`mt-0.5 h-6 w-6 items-center justify-center rounded-md border-[1.5px] ${agree ? 'border-brand bg-brand' : 'border-line bg-white'}`}>
+                  {agree ? <Icon name="check" size={15} color="#111111" /> : null}
                 </View>
                 <Text className="flex-1 text-[13px] leading-[20px] text-muted">
-                  I agree to the <Text className="font-semibold text-brand">Terms of Service</Text> and <Text className="font-semibold text-brand">Privacy Policy</Text>.
+                  I agree to the <Text className="font-semibold text-brand-dark">Terms of Service</Text> and <Text className="font-semibold text-brand-dark">Privacy Policy</Text>.
                 </Text>
               </PressableScale>
             </Reveal>
@@ -82,7 +82,7 @@ export default function Register() {
               <View className="flex-row items-center justify-center">
                 <Text className="text-sm text-muted">Already have an account? </Text>
                 <PressableScale onPress={() => router.replace('/(auth)/login')} className="h-11 justify-center" accessibilityRole="link">
-                  <Text className="text-sm font-semibold text-brand">Log in</Text>
+                  <Text className="text-sm font-semibold text-brand-dark">Log in</Text>
                 </PressableScale>
               </View>
             </Reveal>

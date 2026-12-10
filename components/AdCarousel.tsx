@@ -2,6 +2,7 @@ import { useEffect, useRef } from 'react';
 import { Text, View, useWindowDimensions, type NativeScrollEvent, type NativeSyntheticEvent } from 'react-native';
 import Animated, { Extrapolation, interpolate, useAnimatedScrollHandler, useAnimatedStyle, useSharedValue, type SharedValue } from 'react-native-reanimated';
 import { ADS } from '@/lib/data';
+import { Icon } from './Icon';
 import { PressableScale } from './PressableScale';
 
 const GAP = 12;
@@ -58,16 +59,18 @@ export function AdCarousel() {
         accessibilityLabel="Promotions"
       >
         {ADS.map((ad) => (
-          <View key={ad.id} style={{ width: cardW, backgroundColor: ad.bg }} className="min-h-[92px] flex-row items-center justify-between gap-3 rounded-2xl px-4 py-3.5">
+          <View key={ad.id} style={{ width: cardW }} className="min-h-[104px] flex-row items-center justify-between gap-3 overflow-hidden rounded-3xl bg-ink px-5 py-4">
+            <View className="absolute -right-6 -top-8 h-28 w-28 rounded-full bg-brand/15" />
             <View className="flex-1">
-              <View className="self-start rounded-md bg-ink/10 px-1.5 py-px">
-                <Text className="text-[10px] font-bold text-ink">AD</Text>
+              <View className="self-start rounded-md bg-brand px-1.5 py-px">
+                <Text className="text-[10px] font-extrabold text-ink">OFFER</Text>
               </View>
-              <Text className="mt-1 text-[15px] font-bold text-ink">{ad.title}</Text>
-              <Text className="mt-0.5 text-xs text-muted">{ad.body}</Text>
+              <Text className="mt-1.5 text-[15px] font-bold text-white">{ad.title}</Text>
+              <Text className="mt-0.5 text-xs text-white/60">{ad.body}</Text>
             </View>
-            <PressableScale className="h-11 items-center justify-center rounded-xl bg-brand px-4" accessibilityRole="button" accessibilityLabel="Open offer">
-              <Text className="font-semibold text-white">Open</Text>
+            <PressableScale className="h-11 flex-row items-center gap-1.5 rounded-xl bg-brand px-4" accessibilityRole="button" accessibilityLabel="Open offer">
+              <Text className="font-bold text-ink">Open</Text>
+              <Icon name="arrow-up-right" size={16} color="#111111" />
             </PressableScale>
           </View>
         ))}

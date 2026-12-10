@@ -20,14 +20,15 @@ export default function Rewards() {
     <Screen title="Rewards" tabs>
       <View className="px-5 pt-4">
         <Reveal from="scale">
-          <View className="items-center rounded-3xl bg-brand px-5 py-8">
-            <View className="h-14 w-14 items-center justify-center rounded-full bg-white/20">
-              <Icon name="gift" size={26} color="#FFFFFF" />
+          <View className="items-center overflow-hidden rounded-3xl bg-ink px-5 py-8">
+            <View className="absolute -right-8 -top-10 h-36 w-36 rounded-full bg-brand/15" />
+            <View className="h-14 w-14 items-center justify-center rounded-full bg-brand">
+              <Icon name="gift" size={26} color="#111111" />
             </View>
             <Text className="mt-4 text-xl font-bold text-white">Refer a friend</Text>
-            <Text className="mt-1 text-center text-sm text-white/90">Share your code and earn when they join.</Text>
-            <View className="mt-5 rounded-xl bg-white/20 px-5 py-3">
-              <Text className="text-lg font-bold tracking-widest text-white">{CODE}</Text>
+            <Text className="mt-1 text-center text-sm text-white/60">Share your code and earn when they join.</Text>
+            <View className="mt-5 rounded-xl bg-white/10 px-5 py-3">
+              <Text className="text-lg font-bold tracking-widest text-brand">{CODE}</Text>
             </View>
           </View>
         </Reveal>

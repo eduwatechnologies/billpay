@@ -15,10 +15,10 @@ type Props = {
   footer?: ReactNode;
 };
 
-const shadow: ViewStyle = { shadowColor: '#0F1B3D', shadowOpacity: 0.08, shadowRadius: 18, shadowOffset: { width: 0, height: 10 }, elevation: 5 };
+const shadow: ViewStyle = { shadowColor: '#111111', shadowOpacity: 0.08, shadowRadius: 18, shadowOffset: { width: 0, height: 10 }, elevation: 5 };
 
 /**
- * Shared auth layout: a brand-blue hero with the logo and title, and a white
+ * Shared auth layout: a black hero with the lime logo and title, and a white
  * form card that overlaps the hero. Used by every login/register/reset screen.
  */
 export function AuthShell({ title, subtitle, back, children, footer }: Props) {
@@ -29,23 +29,24 @@ export function AuthShell({ title, subtitle, back, children, footer }: Props) {
     <View className="flex-1 bg-surface">
       <KeyboardAvoidingView behavior={Platform.OS === 'ios' ? 'padding' : undefined} className="flex-1">
         <ScrollView keyboardShouldPersistTaps="handled" showsVerticalScrollIndicator={false} contentContainerStyle={{ flexGrow: 1, paddingBottom: insets.bottom + 24 }}>
-          <View className="rounded-b-[32px] bg-brand px-6 pb-16" style={{ paddingTop: insets.top + 16 }}>
+          <View className="rounded-b-[32px] bg-ink px-6 pb-16" style={{ paddingTop: insets.top + 16 }}>
+            <View className="absolute -right-8 -top-10 h-40 w-40 rounded-full bg-brand/10" />
             {back ? (
               <PressableScale onPress={() => router.back()} accessibilityRole="button" accessibilityLabel="Back" className="-ml-2 h-11 w-11 items-center justify-center">
                 <Icon name="chevron-left" size={26} color="#FFFFFF" />
               </PressableScale>
             ) : null}
             <View className={`flex-row items-center gap-3 ${back ? 'mt-1' : 'mt-2'}`}>
-              <View className="h-12 w-12 items-center justify-center rounded-2xl bg-white">
-                <Text className="text-xl font-bold text-brand">B</Text>
+              <View className="h-12 w-12 items-center justify-center rounded-2xl bg-brand">
+                <Text className="text-xl font-extrabold text-ink">B</Text>
               </View>
               <View>
                 <Text className="text-lg font-bold text-white">BillPay</Text>
-                <Text className="text-[11px] text-white/80">Pay bills in seconds</Text>
+                <Text className="text-[11px] text-white/60">Pay bills in seconds</Text>
               </View>
             </View>
             <Text className="mt-6 text-[26px] font-bold text-white">{title}</Text>
-            {subtitle ? <Text className="mt-1 text-sm leading-5 text-white/85">{subtitle}</Text> : null}
+            {subtitle ? <Text className="mt-1 text-sm leading-5 text-white/60">{subtitle}</Text> : null}
           </View>
 
           <Reveal style={{ marginTop: -40, paddingHorizontal: 20 }}>

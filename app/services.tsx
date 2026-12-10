@@ -12,8 +12,8 @@ export default function Services() {
       <View className="px-5 pt-2">
         {SERVICE_GROUPS.map((g, i) => (
           <Reveal key={g.title} index={i} style={{ marginBottom: 12 }}>
-            <View className="rounded-2xl bg-white p-4">
-              <Text className="mb-3.5 text-sm font-bold text-muted">{g.title}</Text>
+            <View className="rounded-3xl bg-white p-4">
+              <Text className="mb-3 text-sm font-bold text-muted">{g.title}</Text>
               <View className="flex-row flex-wrap gap-y-4">
                 {g.items.map((s) => (
                   <View key={s.label} style={{ width: '25%' }}>

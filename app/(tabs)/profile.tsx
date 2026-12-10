@@ -10,21 +10,21 @@ import { forgetAccount } from '@/lib/biometrics';
 function Row({ icon, label, right, last, danger, onPress }: { icon: IconName; label: string; right?: React.ReactNode; last?: boolean; danger?: boolean; onPress?: () => void }) {
   return (
     <PressableScale onPress={onPress} accessibilityRole="button" className={`h-[52px] flex-row items-center gap-3 px-4 ${last ? '' : 'border-b border-line'}`}>
-      <Icon name={icon} size={20} color={danger ? '#B42318' : '#1F4FD8'} />
+      <Icon name={icon} size={20} color={danger ? '#DC4545' : '#111111'} />
       <Text className={`flex-1 text-[15px] font-medium ${danger ? 'text-danger' : 'text-ink'}`}>{label}</Text>
-      {right ?? <Icon name="chevron-right" size={18} color="#4A5468" />}
+      {right ?? <Icon name="chevron-right" size={18} color="#777777" />}
     </PressableScale>
   );
 }
 
-const Group = ({ children }: { children: React.ReactNode }) => <View className="mx-5 mb-4 overflow-hidden rounded-2xl bg-white">{children}</View>;
+const Group = ({ children }: { children: React.ReactNode }) => <View className="mx-5 mb-4 overflow-hidden rounded-3xl bg-white">{children}</View>;
 
 export default function Profile() {
   const router = useRouter();
   const [bio, setBio] = useState(true);
   const [notif, setNotif] = useState(true);
   const toggle = (v: boolean, set: (b: boolean) => void, label: string) => (
-    <Switch value={v} onValueChange={set} accessibilityLabel={label} trackColor={{ true: '#1F4FD8', false: '#D3DAEA' }} thumbColor="#FFFFFF" />
+    <Switch value={v} onValueChange={set} accessibilityLabel={label} trackColor={{ true: '#B6E000', false: '#E0E0E0' }} thumbColor="#FFFFFF" />
   );
 
   const logout = async () => {
@@ -35,13 +35,13 @@ export default function Profile() {
   return (
     <Screen title="Profile" tabs>
       <Reveal from="scale" style={{ margin: 20 }}>
-        <View className="flex-row items-center gap-3.5 rounded-3xl bg-brand p-4">
-          <View className="h-14 w-14 items-center justify-center rounded-full bg-white/20">
-            <Text className="text-xl font-bold text-white">[A]</Text>
+        <View className="flex-row items-center gap-3.5 rounded-3xl bg-ink p-4">
+          <View className="h-14 w-14 items-center justify-center rounded-full bg-brand">
+            <Text className="text-xl font-bold text-ink">[A]</Text>
           </View>
           <View>
             <Text className="text-[17px] font-bold text-white">[First name] [Last name]</Text>
-            <Text className="mt-0.5 text-[13px] text-white/90">08012345678</Text>
+            <Text className="mt-0.5 text-[13px] text-white/60">08012345678</Text>
           </View>
         </View>
       </Reveal>

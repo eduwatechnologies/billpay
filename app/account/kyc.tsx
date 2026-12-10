@@ -23,9 +23,9 @@ export default function Kyc() {
     >
       <View className="px-5 pt-4">
         <Reveal from="scale">
-          <View className={`flex-row items-center gap-3 rounded-2xl p-4 ${done ? 'bg-success-soft' : 'bg-warn-soft'}`}>
+          <View className={`flex-row items-center gap-3 rounded-3xl p-4 ${done ? 'bg-success-soft' : 'bg-warn-soft'}`}>
             <View className="h-11 w-11 items-center justify-center rounded-full bg-white">
-              <Icon name={done ? 'shield' : 'alert-circle'} size={20} color={done ? '#0B7A43' : '#8A5A00'} />
+              <Icon name={done ? 'shield' : 'alert-circle'} size={20} color={done ? '#84A900' : '#8A5A00'} />
             </View>
             <View className="flex-1">
               <Text className={`text-[15px] font-bold ${done ? 'text-success' : 'text-warn'}`}>{done ? 'Tier 2 verified' : 'Not verified'}</Text>

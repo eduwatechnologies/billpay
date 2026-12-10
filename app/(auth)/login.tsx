@@ -89,7 +89,7 @@ export default function Login() {
 
             <View className="items-end">
               <PressableScale onPress={() => router.push('/(auth)/forgot-password')} className="h-11 justify-center" accessibilityRole="button">
-                <Text className="text-sm font-semibold text-brand">Forgot password?</Text>
+                <Text className="text-sm font-semibold text-brand-dark">Forgot password?</Text>
               </PressableScale>
             </View>
 
@@ -121,13 +121,13 @@ export default function Login() {
               <View className="flex-row items-center justify-center">
                 <Text className="text-sm text-muted">New here? </Text>
                 <PressableScale onPress={() => router.push('/(auth)/register')} className="h-11 justify-center" accessibilityRole="link">
-                  <Text className="text-sm font-semibold text-brand">Create account</Text>
+                  <Text className="text-sm font-semibold text-brand-dark">Create account</Text>
                 </PressableScale>
               </View>
             </Reveal>
 
             <View className="mt-2 flex-row items-center justify-center gap-1.5 pb-2">
-              <Icon name="lock" size={13} color="#8A93A6" />
+              <Icon name="lock" size={13} color="#9A9A9A" />
               <Text className="text-xs text-muted">Your details are encrypted and secure</Text>
             </View>
           </View>

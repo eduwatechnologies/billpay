@@ -30,7 +30,7 @@ export function NetworkPicker({ value, onChange }: { value: string; onChange: (i
               onPress={() => onChange(n.id)}
               accessibilityRole="button"
               accessibilityLabel={n.name}
-              className={`min-h-[76px] items-center justify-center gap-1.5 rounded-2xl border-[1.5px] px-0.5 py-1.5 ${on ? 'border-brand bg-brand-soft' : 'border-[#D3DAEA] bg-white'}`}
+              className={`min-h-[76px] items-center justify-center gap-1.5 rounded-2xl border-[1.5px] px-0.5 py-1.5 ${on ? 'border-brand bg-brand-soft' : 'border-line bg-white'}`}
             >
               <NetworkLogo net={n} />
               <Text className="text-xs font-semibold text-ink">{n.name}</Text>

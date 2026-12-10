@@ -7,9 +7,9 @@ import { Screen } from '@/components/Screen';
 import { NOTIFICATIONS } from '@/lib/data';
 
 const TONE = {
-  success: { bg: 'bg-success-soft', color: '#0B7A43' },
+  success: { bg: 'bg-success-soft', color: '#84A900' },
   warn: { bg: 'bg-warn-soft', color: '#8A5A00' },
-  brand: { bg: 'bg-brand-soft', color: '#1F4FD8' },
+  brand: { bg: 'bg-brand-soft', color: '#8EAF00' },
 } as const;
 
 export default function Notifications() {
@@ -24,7 +24,7 @@ export default function Notifications() {
       back
       action={
         <PressableScale onPress={markAll} accessibilityRole="button" className="h-11 justify-center px-2">
-          <Text className="text-sm font-semibold text-brand">Mark all read</Text>
+          <Text className="text-sm font-semibold text-brand-dark">Mark all read</Text>
         </PressableScale>
       }
     >

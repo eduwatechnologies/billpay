@@ -7,7 +7,7 @@ import { Reveal } from '@/components/Reveal';
 import { Screen } from '@/components/Screen';
 import { SMS_RATE, naira } from '@/lib/data';
 
-const box = 'rounded-xl border-[1.5px] border-[#D3DAEA] bg-white px-4 py-3 text-[15px] text-ink';
+const box = 'rounded-[14px] border-[1.5px] border-line bg-white px-4 py-3 text-[15px] text-ink';
 
 function Hint({ left, right }: { left: string; right: string }) {
   return (
@@ -48,17 +48,17 @@ export default function BulkSms() {
         </Reveal>
         <Reveal index={1}>
           <Text className="mb-1.5 mt-4 text-[13px] font-semibold text-muted">Recipients</Text>
-          <TextInput className={box} style={{ height: 88, textAlignVertical: 'top' }} multiline value={to} onChangeText={setTo} placeholder="08012345678, 08098765432" placeholderTextColor="#8A93A6" keyboardType="numbers-and-punctuation" accessibilityLabel="Recipients" />
+          <TextInput className={box} style={{ height: 88, textAlignVertical: 'top' }} multiline value={to} onChangeText={setTo} placeholder="08012345678, 08098765432" placeholderTextColor="#9A9A9A" keyboardType="numbers-and-punctuation" accessibilityLabel="Recipients" />
           <Hint left="Separate numbers with commas or new lines" right={`${numbers.length} numbers`} />
           {/* Upload contacts needs expo-document-picker; add it when you build the real flow. */}
         </Reveal>
         <Reveal index={2}>
           <Text className="mb-1.5 mt-4 text-[13px] font-semibold text-muted">Message</Text>
-          <TextInput className={box} style={{ height: 96, textAlignVertical: 'top' }} multiline value={msg} onChangeText={setMsg} placeholder="Type your message" placeholderTextColor="#8A93A6" accessibilityLabel="Message" />
+          <TextInput className={box} style={{ height: 96, textAlignVertical: 'top' }} multiline value={msg} onChangeText={setMsg} placeholder="Type your message" placeholderTextColor="#9A9A9A" accessibilityLabel="Message" />
           <Hint left="1 page = 160 characters" right={`${msg.length} chars · ${pages} page${pages > 1 ? 's' : ''}`} />
         </Reveal>
         <Reveal index={3} style={{ marginTop: 16 }}>
-          <View className="gap-2 rounded-2xl bg-white p-4">
+          <View className="gap-2 rounded-3xl bg-white p-4">
             <View className="flex-row justify-between"><Text className="text-sm text-muted">SMS pages</Text><Text className="text-sm text-muted">{pages}</Text></View>
             <View className="flex-row justify-between"><Text className="text-sm text-muted">Cost per SMS</Text><Text className="text-sm text-muted">{naira(SMS_RATE)}</Text></View>
             <View className="flex-row justify-between border-t border-line pt-2"><Text className="text-sm font-bold text-ink">Total</Text><Text className="text-sm font-bold text-ink">{naira(total)}</Text></View>

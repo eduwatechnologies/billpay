@@ -32,7 +32,7 @@ export default function History() {
               className="min-h-16 flex-row items-center gap-3 rounded-2xl bg-white px-3.5 py-3"
             >
               <View className="h-11 w-11 items-center justify-center rounded-full bg-brand-soft">
-                <Icon name={t.icon} size={20} />
+                <Icon name={t.icon} size={20} color="#8EAF00" />
               </View>
               <View className="flex-1">
                 <Text className="text-sm font-semibold text-ink">{t.title}</Text>

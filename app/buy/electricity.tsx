@@ -33,9 +33,9 @@ export default function Electricity() {
       <View className="px-5">
         <Reveal>
           <Text className="mb-2 mt-5 text-[13px] font-semibold text-muted">Provider</Text>
-          <PressableScale accessibilityRole="button" className="h-[52px] flex-row items-center justify-between rounded-xl border-[1.5px] border-[#D3DAEA] bg-white px-4">
+          <PressableScale accessibilityRole="button" className="h-[52px] flex-row items-center justify-between rounded-[14px] border-[1.5px] border-line bg-white px-4">
             <Text className="text-base text-ink">[DISCO NAME]</Text>
-            <Icon name="chevron-right" size={18} color="#4A5468" />
+            <Icon name="chevron-right" size={18} color="#777777" />
           </PressableScale>
         </Reveal>
         <Reveal index={1}>
@@ -47,7 +47,7 @@ export default function Electricity() {
         <Reveal index={2}><Field label="Meter number" value={meter} onChangeText={setMeter} keyboardType="number-pad" placeholder="00000000000" /></Reveal>
         <Reveal index={3}><Field label="Amount" value={amount} onChangeText={setAmount} keyboardType="number-pad" /></Reveal>
         <Reveal index={4} style={{ marginTop: 24 }}>
-          <View className="gap-2.5 rounded-2xl bg-white p-4">
+          <View className="gap-2.5 rounded-3xl bg-white p-4">
             <View className="flex-row justify-between"><Text className="text-sm text-ink">Amount</Text><Text className="text-sm text-ink">{naira(n)}</Text></View>
             <View className="flex-row justify-between"><Text className="text-sm text-muted">Service fee</Text><Text className="text-sm text-muted">₦[FEE]</Text></View>
           </View>

@@ -6,9 +6,9 @@ export function Chip({ label, selected, onPress }: { label: string; selected?: b
     <PressableScale
       onPress={onPress}
       accessibilityRole="button"
-      className={`h-11 items-center justify-center rounded-xl border-[1.5px] px-[18px] ${selected ? 'border-brand bg-brand-soft' : 'border-[#D3DAEA] bg-white'}`}
+      className={`h-11 items-center justify-center rounded-[14px] border-[1.5px] px-[18px] ${selected ? 'border-brand bg-brand-soft' : 'border-line bg-white'}`}
     >
-      <Text className={`text-sm font-semibold ${selected ? 'text-brand' : 'text-ink'}`}>{label}</Text>
+      <Text className={`text-sm font-semibold ${selected ? 'text-brand-dark' : 'text-ink'}`}>{label}</Text>
     </PressableScale>
   );
 }

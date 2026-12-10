@@ -44,7 +44,7 @@ export default function Airtime() {
           </View>
         </Reveal>
         <Reveal index={3} style={{ marginTop: 24 }}>
-          <View className="gap-2.5 rounded-2xl bg-white p-4">
+          <View className="gap-2.5 rounded-3xl bg-white p-4">
             <View className="flex-row justify-between"><Text className="text-sm text-muted">Wallet balance</Text><Text className="text-sm text-muted">{naira(BALANCE)}</Text></View>
             <View className="flex-row justify-between"><Text className="text-sm text-ink">Amount</Text><Text className="text-sm text-ink">{naira(amount)}</Text></View>
             <View className="flex-row justify-between border-t border-line pt-2.5"><Text className="text-sm font-bold text-ink">Total</Text><Text className="text-sm font-bold text-ink">{naira(amount)}</Text></View>

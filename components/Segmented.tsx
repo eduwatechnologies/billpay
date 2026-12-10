@@ -19,8 +19,8 @@ export function Segmented({ options, value, onChange }: Props) {
   const pill = useAnimatedStyle(() => ({ transform: [{ translateX: x.value }] }));
 
   return (
-    <View className="flex-row rounded-2xl bg-brand-soft p-1" onLayout={(e) => setW(e.nativeEvent.layout.width - 8)}>
-      <Animated.View style={[{ position: 'absolute', top: 4, left: 4, height: 44, width: seg, borderRadius: 11, backgroundColor: '#1F4FD8' }, pill]} />
+    <View className="flex-row rounded-2xl bg-surface p-1" onLayout={(e) => setW(e.nativeEvent.layout.width - 8)}>
+      <Animated.View style={[{ position: 'absolute', top: 4, left: 4, height: 44, width: seg, borderRadius: 11, backgroundColor: '#B6E000' }, pill]} />
       {options.map((o) => (
         <Pressable
           key={o}
@@ -31,7 +31,7 @@ export function Segmented({ options, value, onChange }: Props) {
           }}
           className="h-11 flex-1 items-center justify-center"
         >
-          <Text className={`text-sm font-bold ${o === value ? 'text-white' : 'text-brand'}`}>{o}</Text>
+          <Text className={`text-sm font-bold ${o === value ? 'text-ink' : 'text-muted'}`}>{o}</Text>
         </Pressable>
       ))}
     </View>

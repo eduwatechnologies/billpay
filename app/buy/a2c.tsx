@@ -48,7 +48,7 @@ export default function A2C() {
           </View>
         </Reveal>
         <Reveal index={3} style={{ marginTop: 24 }}>
-          <View className="gap-2.5 rounded-2xl bg-white p-4">
+          <View className="gap-2.5 rounded-3xl bg-white p-4">
             <View className="flex-row justify-between"><Text className="text-sm text-muted">Airtime sent</Text><Text className="text-sm text-muted">{naira(amount)}</Text></View>
             <View className="flex-row justify-between"><Text className="text-sm text-muted">Payout rate</Text><Text className="text-sm text-muted">{Math.round(RATE * 100)}%</Text></View>
             <View className="flex-row justify-between border-t border-line pt-2.5"><Text className="text-sm font-bold text-ink">You receive</Text><Text className="text-sm font-bold text-ink">{naira(payout)}</Text></View>

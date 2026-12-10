@@ -42,7 +42,7 @@ export default function Data() {
               const on = p.id === planId;
               return (
                 <View key={p.id} style={{ width: '48.5%' }}>
-                  <PressableScale onPress={() => setPlanId(p.id)} accessibilityRole="button" className={`min-h-[76px] rounded-2xl border-[1.5px] p-3 ${on ? 'border-brand bg-brand-soft' : 'border-[#D3DAEA] bg-white'}`}>
+                  <PressableScale onPress={() => setPlanId(p.id)} accessibilityRole="button" className={`min-h-[76px] rounded-2xl border-[1.5px] p-3 ${on ? 'border-brand bg-brand-soft' : 'border-line bg-white'}`}>
                     <Text className="text-base font-bold text-ink">{p.size}</Text>
                     <Text className="mt-0.5 text-xs text-muted">{p.validity}</Text>
                     <Text className="mt-1.5 text-sm font-semibold text-ink">{naira(p.price)}</Text>

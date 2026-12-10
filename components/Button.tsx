@@ -2,21 +2,22 @@ import { Text } from 'react-native';
 import { Icon, type IconName } from './Icon';
 import { PressableScale } from './PressableScale';
 
-type Props = { label: string; onPress?: () => void; variant?: 'primary' | 'outline' | 'light'; icon?: IconName; disabled?: boolean };
+type Props = { label: string; onPress?: () => void; variant?: 'primary' | 'dark' | 'outline' | 'light'; icon?: IconName; disabled?: boolean };
 
 const box = {
   primary: 'bg-brand',
-  outline: 'border-[1.5px] border-brand bg-white',
+  dark: 'bg-ink',
+  outline: 'border-[1.5px] border-brand-dark bg-white',
   light: 'bg-white',
 } as const;
-const text = { primary: 'text-white', outline: 'text-brand', light: 'text-brand' } as const;
-const tint = { primary: '#FFFFFF', outline: '#1F4FD8', light: '#1F4FD8' } as const;
+const text = { primary: 'text-ink', dark: 'text-white', outline: 'text-brand-dark', light: 'text-ink' } as const;
+const tint = { primary: '#111111', dark: '#FFFFFF', outline: '#8EAF00', light: '#111111' } as const;
 
 export function Button({ label, onPress, variant = 'primary', icon, disabled }: Props) {
   return (
     <PressableScale
       wrapperClassName="w-full"
-      className={`h-[54px] flex-row items-center justify-center gap-2 rounded-2xl ${box[variant]} ${disabled ? 'opacity-50' : ''}`}
+      className={`h-[54px] flex-row items-center justify-center gap-2 rounded-2xl ${box[variant]} ${disabled ? 'opacity-40' : ''}`}
       onPress={onPress}
       disabled={disabled}
       accessibilityRole="button"

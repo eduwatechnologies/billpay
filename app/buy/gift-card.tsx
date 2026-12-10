@@ -37,7 +37,7 @@ export default function GiftCard() {
           <PressableScale onPress={() => router.push('/(tabs)/history')} accessibilityRole="button" className="h-14 flex-row items-center gap-3 rounded-2xl bg-white px-4">
             <Icon name="clock" size={20} />
             <Text className="flex-1 text-[15px] font-semibold text-ink">Gift card orders</Text>
-            <Icon name="chevron-right" size={18} color="#4A5468" />
+            <Icon name="chevron-right" size={18} color="#777777" />
           </PressableScale>
         </Reveal>
       </View>

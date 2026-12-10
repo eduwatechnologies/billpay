@@ -21,13 +21,14 @@ export default function Fund() {
     <Screen title="Fund wallet" back>
       <View className="px-5 pt-2">
         <Reveal from="scale">
-          <View className="rounded-3xl bg-brand p-6">
-            <Text className="text-[13px] text-white/90">Transfer to this account</Text>
+          <View className="overflow-hidden rounded-3xl bg-ink p-6">
+            <View className="absolute -right-10 -top-10 h-36 w-36 rounded-full bg-brand/15" />
+            <Text className="text-[13px] text-white/60">Transfer to this account</Text>
             <Text className="mt-2 text-[32px] font-bold tracking-widest text-white">{ACCOUNT}</Text>
             <Text className="mt-2 text-sm text-white">[BANK NAME]</Text>
-            <Text className="text-sm text-white/90">[ACCOUNT NAME]</Text>
+            <Text className="text-sm text-white/60">[ACCOUNT NAME]</Text>
             <View className="mt-5">
-              <Button label={copied ? 'Copied' : 'Copy account number'} variant="light" icon={copied ? 'check' : 'copy'} onPress={copy} />
+              <Button label={copied ? 'Copied' : 'Copy account number'} variant="primary" icon={copied ? 'check' : 'copy'} onPress={copy} />
             </View>
           </View>
         </Reveal>
@@ -39,7 +40,7 @@ export default function Fund() {
           <PressableScale accessibilityRole="button" className="mt-2.5 h-[60px] flex-row items-center gap-3 rounded-2xl bg-white px-4">
             <Icon name="credit-card" size={22} />
             <Text className="flex-1 text-[15px] font-semibold text-ink">Pay with card</Text>
-            <Icon name="chevron-right" size={18} color="#4A5468" />
+            <Icon name="chevron-right" size={18} color="#777777" />
           </PressableScale>
         </Reveal>
       </View>

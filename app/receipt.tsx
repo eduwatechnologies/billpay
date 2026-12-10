@@ -10,9 +10,9 @@ import { Screen } from '@/components/Screen';
 import { naira } from '@/lib/data';
 
 const LOOK = {
-  success: { title: 'Transaction successful', icon: 'check', color: '#0B7A43', bg: '#E3F5EA', label: 'Successful' },
+  success: { title: 'Transaction successful', icon: 'check', color: '#84A900', bg: '#EDF4D3', label: 'Successful' },
   pending: { title: 'Transaction pending', icon: 'clock', color: '#8A5A00', bg: '#FFF1D6', label: 'Pending' },
-  failed: { title: 'Transaction failed', icon: 'x', color: '#B42318', bg: '#FDE7E5', label: 'Failed' },
+  failed: { title: 'Transaction failed', icon: 'x', color: '#DC4545', bg: '#FCE9E9', label: 'Failed' },
 } as const;
 
 function Line({ label, value, bold }: { label: string; value: string; bold?: boolean }) {
@@ -61,7 +61,7 @@ export default function Receipt() {
           </Reveal>
         </View>
         <Reveal index={3}>
-          <View className="gap-3.5 rounded-2xl bg-white p-4">
+          <View className="gap-3.5 rounded-3xl bg-white p-4">
             <Line label="Service" value={p.service ?? 'MTN airtime'} />
             <Line label="Details" value={p.phone ?? '08012345678'} />
             <Line label="Reference" value="[REFERENCE]" />

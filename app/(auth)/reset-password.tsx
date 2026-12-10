@@ -54,7 +54,7 @@ export default function ResetPassword() {
               <View className="flex-row items-center justify-center">
                 <Text className="text-sm text-muted">Didn't get it? </Text>
                 <PressableScale className="h-11 justify-center" accessibilityRole="button">
-                  <Text className="text-sm font-semibold text-brand">Resend code</Text>
+                  <Text className="text-sm font-semibold text-brand-dark">Resend code</Text>
                 </PressableScale>
               </View>
             </Reveal>
